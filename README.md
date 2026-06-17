@@ -1,21 +1,34 @@
 # 👋 Hi, I'm Illia Lykhovyd
 
-### 👨‍💻 Junior Frontend Developer | React | Next.js
+## 👨‍💻 Full Stack Developer | React • Next.js • Node.js • Express.js
 
-Junior Frontend Developer with a Bachelor's degree in Computer Engineering and a strong technical foundation. I specialize in client-side development, focusing on React and Next.js. I have practical experience building responsive web applications, integrating REST APIs, and implementing modern rendering strategies (SSR/CSR). Experienced in working within an Agile/Scrum environment (acting as a Scrum Master in team projects). I am passionate about writing clean, optimized code and continuously learning new technologies to build scalable web solutions.
+Full Stack Web Developer with a Bachelor's degree in Computer Engineering. I build modern web applications using React, Next.js, Node.js, Express.js, and MongoDB. Experienced in developing responsive user interfaces, implementing authentication and authorization, integrating REST APIs, and building full-stack applications with SSR/CSR rendering strategies. Passionate about clean code, scalable architecture, and continuous learning.
 
 ---
 
-### 🧰 Tech Stack
-**Languages:** JavaScript (ES6+) | TypeScript | HTML5 | CSS3 (CSS Modules)  
-**Frameworks & Libraries:** React | Next.js (App Router) | TanStack Query | Axios | Formik | Yup | Swiper.js  
-**Tools & Methodologies:** Git | GitHub | Vercel | Figma | REST API | Agile / Scrum  
+## 🧰 Tech Stack
+
+### Languages
+JavaScript (ES6+) • TypeScript • HTML5 • CSS3
+
+### Frontend
+React • Next.js (App Router) • TanStack Query • Zustand • Axios • Formik • Yup
+
+### Backend
+Node.js • Express.js • MongoDB • REST API
+
+### Tools
+Git • GitHub • Vercel • Figma
+
+### Concepts
+Authentication & Authorization • SSR / CSR • Responsive Design • State Management • Agile / Scrum
 
 ---
 
 ### 💻 Featured Projects
 
-- **[NoteHub](https://github.com/IlliaLykhovyd/06-notehub-nextjs)** – A web application utilizing hybrid rendering (SSR and CSR) built with Next.js App Router. Features include strongly typed component architecture, optimized API data fetching with TanStack Query, and robust form handling (Formik, Yup).
+- **[NoteHub](https://github.com/IlliaLykhovyd/09-auth)** – A Next.js App Router application with authentication, authorization, protected routes, and note management features. Built using TypeScript, Zustand, TanStack Query, Axios, and Yup, with hybrid SSR/CSR rendering, cookie-based session management, profile editing, and full CRUD operations for notes.
+- **[Royal Adventure](https://github.com/IlliaLykhovyd/STP-12568)** – A commercial team project developed as part of the GoIT × Evoplay collaboration. A responsive promotional website for the Royal Adventure game, built with HTML5, CSS3, and JavaScript. Contributed as a Team Lead, coordinating development tasks, collaborating with a designer and another developer, and implementing client-requested revisions throughout the project lifecycle.
 - **[Customer Feedback Module](https://github.com/Bohdan-Melnyk477/Tailed-House)** – A collaborative Agile project where I acted as a Developer and Scrum Master. Integrated a REST API to fetch reviews and developed an interactive UI slider with dynamic pagination and animations using Swiper.js.
 - **[Image Search App](https://github.com/IlliaLykhovyd/goit-js-hw-12)** – An asynchronous web application for searching and viewing high-resolution images via the Pixabay REST API. Built with Vanilla JS, Axios, and external UI libraries for modal galleries.
 
